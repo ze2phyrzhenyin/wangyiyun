@@ -1,0 +1,53 @@
+:root {
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    monospace;
+
+  --background: #f7f1ea;
+  --background-soft: #fffaf4;
+  --background-glow: rgba(232, 77, 91, 0.16);
+  --surface: rgba(255, 255, 255, 0.76);
+  --surface-strong: rgba(255, 255, 255, 0.94);
+  --surface-muted: rgba(111, 78, 55, 0.07);
+  --text-main: #211a18;
+  --text-muted: #766a63;
+  --text-subtle: #9c8f86;
+  --accent-red: #d94452;
+  --accent-red-strong: #bf2838;
+  --accent-red-soft: rgba(217, 68, 82, 0.13);
+  --accent-warm: #9a6532;
+  --border-soft: rgba(52, 38, 32, 0.12);
+  --border-strong: rgba(52, 38, 32, 0.2);
+  --shadow-card: 0 24px 80px rgba(52, 38, 32, 0.12);
+  --shadow-soft: 0 16px 40px rgba(52, 38, 32, 0.09);
+  --ring: rgba(217, 68, 82, 0.28);
+  --radius-xl: 32px;
+  --radius-lg: 24px;
+  --radius-md: 18px;
+  --radius-sm: 12px;
+  --page-max: 1440px;
+}
+
+:root[data-theme="dark"] {
+  --background: #090a0f;
+  --background-soft: #11131b;
+  --background-glow: rgba(232, 77, 91, 0.22);
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-strong: rgba(255, 255, 255, 0.1);
+  --surface-muted: rgba(255, 255, 255, 0.045);
+  --text-main: #f6f1ea;
+  --text-muted: #a9b0bd;
+  --text-subtle: #6b7280;
+  --accent-red: #e84d5b;
+  --accent-red-strong: #ff6470;
+  --accent-red-soft: rgba(232, 77, 91, 0.18);
+  --accent-warm: #f5c98b;
+  --border-soft: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --shadow-card: 0 24px 80px rgba(0, 0, 0, 0.35);
+  --shadow-soft: 0 18px 60px rgba(0, 0, 0, 0.28);
+  --ring: rgba(232, 77, 91, 0.28);
+}

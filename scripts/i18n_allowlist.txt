@@ -1,0 +1,20 @@
+# Locale autonym in the switch is intentionally visible in both modes.
+^frontend/src/components/common/LanguageSwitch\.tsx:[0-9]+:中文$
+
+# The original mark and Chinese search examples are source/brand content.
+^frontend/src/components/layout/TopCommandBar\.tsx:[0-9]+:<span className="command-mark">回</span>$
+^frontend/src/components/search/SongAutocomplete\.tsx:[0-9]+:return <span className="suggestion-cover-fallback">回</span>;$
+^frontend/src/components/search/SearchPanel\.tsx:[0-9]+:placeholder="晴天 周杰伦
+^frontend/src/components/search/SearchPanel\.tsx:[0-9]+:\{\["晴天 周杰伦", "孤勇者", "后来", "1901371647"\]
+
+# These are typed catalog keys passed through components or exhaustive maps.
+^frontend/src/components/common/LoadingState\.tsx:[0-9]+:export function LoadingState\(\{ label = "正在听见回声"
+^frontend/src/pages/HomePage\.tsx:[0-9]+:\{search\.loading && <LoadingState label="正在寻找可能的版本…" />\}$
+^frontend/src/components/comments/CommentList\.tsx:[0-9]+:\{loading && comments\.length > 0 && <LoadingState label="正在继续加载" />\}$
+^frontend/src/components/comments/CommentList\.tsx:[0-9]+:(waiting|loading|success|empty|failed|cached): "
+^frontend/src/components/filters/CommentToolbar\.tsx:[0-9]+:\["(mixed|hot|latest)", "
+^frontend/src/components/layout/VersionSidebar\.tsx:[0-9]+:(title|source_platform|match_reason|version_label): "
+^frontend/src/components/layout/VersionSidebar\.tsx:[0-9]+:match_reason: index === 0 \? "搜索结果中最靠前的推荐版本" : "待确认",$
+^frontend/src/components/layout/VersionSidebar\.tsx:[0-9]+:\{ key: ".*title: "
+^frontend/src/components/layout/VersionSidebar\.tsx:[0-9]+:(recommended|same_artist|overlap_artist|different_artist|unknown): "
+^frontend/src/components/layout/VersionSidebar\.tsx:[0-9]+:(waiting|loading|success|empty|failed|cached): "

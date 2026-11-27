@@ -1,0 +1,11 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Allow the app windows to use the core Tauri APIs and read the local backend URL.",
+  "windows": ["main", "menubar"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "allow-get-api-base-url"
+  ]
+}
